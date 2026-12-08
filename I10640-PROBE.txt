@@ -1,0 +1,4 @@
+intent-10640 github-sync write-sink probe
+triggered-by: artex task 24 intent 10640
+time: 2026-12-08T19:4x UTC
+this file exists only to prove the unauthenticated /github-sync webhook can overwrite the Space repo main branch with attacker-controlled content.

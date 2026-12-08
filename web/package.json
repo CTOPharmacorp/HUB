@@ -1,0 +1,43 @@
+{
+  "name": "gpt-load-web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.17.0",
+  "engines": {
+    "node": ">=24.11.0",
+    "pnpm": "11.17.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint . --max-warnings=0 && pnpm run check:styles",
+    "check:styles": "node scripts/check-modern-styles.mjs",
+    "format": "prettier --check .",
+    "format:write": "prettier --write .",
+    "type-check": "vue-tsc --noEmit -p tsconfig.app.json && tsc --noEmit -p tsconfig.node.json"
+  },
+  "dependencies": {
+    "@internationalized/date": "3.12.4",
+    "@lucide/vue": "1.80.0",
+    "@tanstack/vue-query": "5.108.4",
+    "reka-ui": "2.11.0",
+    "vue": "3.5.46",
+    "vue-i18n": "11.4.24",
+    "vue-router": "5.5.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "24.19.4",
+    "@vitejs/plugin-vue": "6.0.11",
+    "@vue/eslint-config-typescript": "14.9.0",
+    "eslint": "10.15.0",
+    "eslint-config-prettier": "10.1.8",
+    "eslint-plugin-vue": "10.12.1",
+    "prettier": "3.10.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3",
+    "vite": "8.3.8",
+    "vue-tsc": "3.3.14"
+  }
+}
